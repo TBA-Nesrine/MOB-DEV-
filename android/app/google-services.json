@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "297556550023",
+    "project_id": "fir-tp-5053a",
+    "storage_bucket": "fir-tp-5053a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:297556550023:android:88280cfea401a4fb577322",
+        "android_client_info": {
+          "package_name": "com.example.firebase_tp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "297556550023-a86sr8hgrtug9ip9vthcsrjpipbb0cbo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCbutMZXnrcQ1Hc0HxTroT_QgepvW10agA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "297556550023-a86sr8hgrtug9ip9vthcsrjpipbb0cbo.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
