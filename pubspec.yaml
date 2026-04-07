@@ -1,0 +1,32 @@
+name: tp3_audio
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # 🔊 Lecture audio
+  just_audio: ^0.10.5
+
+  # 🔄 Service en arrière-plan
+  flutter_background_service: ^5.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  
+  assets:
+    - assets/sounds/music.mp3
